@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css"> -->
+
+    <title>AllInOneTechnology.in</title>
+    <link rel="stylesheet" href="styled.css">
+    <style>
+        .overAll {
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+            transition: 0.4s;
+            padding: 10px 30px;
+            line-height: 50px;
+        }
+
+        .overAll:hover {
+            background-color: #7679ff;
+            ;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="font-weight: 700;">allinonetechnology.in</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div class="container my-5">
+        <h4 class="title my-4" style="text-align: center;">Feel free to contact us</h4>
+        <form action="https://formcarry.com/s/5yoEqReqXiF" method="POST" accept-charset="UTF-8" class="row g-3">
+            <div class="col-md-6">
+                <label for="name" class="form-label">Enter your name</label>
+                <input type="text" name="name" class="form-control" id="inputEmail4">
+            </div>
+            <div class="col-md-6">
+                <label for="email" class="form-label">Your email here</label>
+                <input type="email" name="email" class="form-control" id="inputPassword4">
+            </div>
+            <div class="col-12">
+                <label for="inputAddress" class="form-label">Address (Please mention full address)</label>
+                <input type="text" class="form-control" id="inputAddress">
+            </div>
+            <div class="col-md-4">
+                <label for="inputState" class="form-label">Select your item</label> <br>
+                <a href="#" class="overAll" id="doorsSel">FRP Doors</a> <a href="doors.html">View</a> <br>
+                <a href="#" class="overAll" id="cabin">Cabins</a> <br>
+                <a href="#" class="overAll" id="ventils">Ventilators</a> <br>
+                <a href="#" class="overAll" id="sheetsSel">FRP Sheets</a><a href="sheets.html">View</a> <br>
+                <a href="#" class="overAll" id="productsSel">Domestic Items</a><a href="frpfurnitures.html">View</a>
+                <br>
+                <a href="#" class="overAll" id="ventil">Industrial parts</a><a href="industrial.html">View</a> <br>
+                <a href="#" class="overAll" id="automobiles">Automobile</a> <a href="auto.html">View</a> <br>
+                <a href="#" class="overAll" id="play">Playground Equipments</a> <a href="play.html">View</a> <br>
+                <a href="#" class="overAll" id="water">Water tanks and chambers</a> <a href="water.html">View</a> <br>
+            </div>
+            <div class="col-md-8" id="changes"
+                style="display: flex; align-items: center; flex-direction: column; line-height: 60px; margin: 30px 0;">
+                <i class="fas fa-arrow-left"></i> <b> First select an option</b>
+
+            </div>
+            <div class="col-12" style="display: flex; justify-content: center; align-items: center;">
+                <button type="submit" id="takehar">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        let changes = document.getElementById("changes");
+        let doorsSel = document.getElementById("doorsSel");
+        let sheetsSel = document.getElementById("sheetsSel");
+        let productsSel = document.getElementById("productsSel");
+        let ventil = document.getElementById("ventil");
+        let cabin = document.getElementById("cabin");
+        let automobiles = document.getElementById("automobiles");
+        let others = document.getElementById("others");
+        let play = document.getElementById("play");
+        let water = document.getElementById("water");
+        doorsSel.addEventListener("click", function () {
+            changes.innerHTML = `
+            <h4>Your selected option is FRP Doors</h4> <br>
+                <select name="select" class="form-select" id="inputState">
+                    <option>--Choose FRP Door code--</option>
+                    <option>FRP Door 57</option>
+                    <option>FRP Door 58</option>
+                    <option>FRP Door 59</option>
+                    <option>FRP Door 60</option>
+                    <option>FRP Door 61</option>
+                    <option>FRP Door 62</option>
+                    <option>FRP Door 63</option>
+                    <option>FRP Door 64</option>
+                    <option>FRP Door 65</option>
+                    <option>FRP Door 66</option>
+                    <option>FRP Door 67</option>
+                    <option>FRP Door 68</option>
+                    <option>FRP Door 69</option>
+                    <option>FRP Door 70</option>
+                    <option>FRP Door 71</option>
+                    <option>FRP Door 72</option>
+                    <option>FRP Door 73</option>
+                    <option>FRP Door 74</option>
+                    <option>FRP Door 75</option>
+                </select>
+                <br>
+
+                <select name="select" class="form-select" id="inputState">
+                    <option>--Choose Lamination Door code--</option>
+                    <option>K-261</option>
+                    <option>K-262</option>
+                    <option>K-263</option>
+                    <option>K-264</option>
+                    <option>K-265</option>
+                    <option>K-266</option>
+                    <option>K-267</option>
+                    <option>K-268</option>
+                    <option>K-269</option>
+                    <option>K-270</option>
+                    <option>K-271</option>
+                    <option>K-272</option>
+                    <option>K-273</option>
+                    <option>K-274</option>
+                    <option>K-275</option>
+                    <option>K-276</option>
+                    <option>K-277</option>
+                    <option>K-278</option>
+                    <option>K-279</option>
+                    <option>K-280</option>
+                    <option>K-281</option>
+                    <option>K-282</option>
+                    <option>K-283</option>
+                    <option>K-284</option>
+                    <option>K-285</option>
+                    <option>K-286</option>
+                    <option>K-287</option>
+                    <option>K-288</option>
+                    <option>K-289</option>
+                    <option>K-290</option>
+                    <option>K-291</option>
+                    <option>K-292</option>
+                    <option>K-293</option>
+                    <option>K-294</option>
+                    <option>K-295</option>
+                    <option>K-296</option>
+                    <option>K-297</option>
+                    <option>K-298</option>
+                    <option>K-299</option>
+                    <option>K-300</option>
+                    <option>K-301</option>
+                    <option>K-302</option>
+                    <option>K-303</option>
+                    <option>K-304</option>
+                    <option>K-305</option>
+                    <option>K-306</option>
+                    <option>K-307</option>
+                    <option>K-308</option>
+                    <option>K-309</option>
+                    <option>K-310</option>
+                    <option>K-311</option>
+                    <option>K-312</option>
+                    <option>K-313</option>
+                    <option>K-314</option>
+                    <option>K-315</option>
+                    <option>K-316</option>
+                    <option>K-317</option>
+                    <option>K-318</option>
+                    <option>K-319</option>
+                    <option>K-320</option>
+                    <option>K-321</option>
+                    <option>K-322</option>
+                    <option>K-323</option>
+                    <option>K-324</option>
+                    <option>K-325</option>
+                    <option>K-326</option>
+                    <option>K-327</option>
+                    <option>K-328</option>
+                    <option>K-329</option>
+                    <option>K-330</option>
+                    <option>K-331</option>
+                    <option>K-332</option>
+                    <option>K-333</option>
+                    <option>K-334</option>
+                    <option>K-335</option>
+                    <option>K-336</option>
+                    <option>K-337</option>
+                    <option>K-338</option>
+                    <option>K-339</option>
+                    <option>K-340</option>
+                    <option>K-341</option>
+                    <option>K-342</option>
+                    <option>K-343</option>
+                    <option>K-344</option>
+                    <option>K-345</option>
+                    <option>K-346</option>
+                    <option>K-347</option>
+                    <option>K-348</option>
+                    <option>K-349</option>
+                    <option>K-350</option>
+                    <option>K-351</option>
+                    <option>K-352</option>
+                    <option>K-353</option>
+                    <option>K-354</option>
+                    <option>K-355</option>
+                    <option>K-356</option>
+                    <option>K-357</option>
+                    <option>K-358</option>
+                    <option>K-359</option>
+                    <option>K-360</option>
+                    <option>K-361</option>
+                    <option>K-362</option>
+                    <option>K-363</option>
+                    <option>K-364</option>
+                    <option>K-365</option>
+                    <option>K-366</option>
+                    <option>K-367</option>
+                    <option>K-368</option>
+                    <option>K-369</option>
+                    <option>K-370</option>
+                    <option>K-371</option>
+                    <option>K-372</option>
+                    <option>K-373</option>
+                    <option>K-374</option>
+                    <option>K-375</option>
+                    <option>K-376</option>
+                    <option>K-377</option>
+                    <option>K-378</option>
+                    <option>K-379</option>
+                    <option>K-380</option>
+                    <option>K-381</option>
+                    <option>K-382</option>
+                    <option>K-383</option>
+                    <option>K-384</option>
+                    <option>K-385</option>
+                    <option>K-386</option>
+                    <option>K-387</option>
+                    <option>K-388</option>
+                    <option>K-389</option>
+                    <option>K-390</option>
+                    <option>K-391</option>
+                    <option>K-392</option>
+                    <option>K-393</option>
+                    <option>K-394</option>
+                    <option>K-395</option>
+                    <option>K-396</option>
+                    <option>K-397</option>
+                    <option>K-398</option>
+                    <option>K-399</option>
+                    <option>K-400</option>
+                    <option>K-401</option>
+                    <option>K-402</option>
+                    <option>K-403</option>
+                    <option>K-404</option>
+                    <option>K-405</option>
+                    <option>K-406</option>
+                    <option>K-407</option>
+                    <option>K-408</option>
+                    <option>K-409</option>
+                    <option>K-410</option>
+                    <option>K-411</option>
+                    <option>K-412</option>
+                    <option>K-413</option>
+                    <option>K-414</option>
+                    <option>K-415</option>
+                    <option>K-416</option>
+                    <option>K-417</option>
+                    <option>K-418</option>
+                    <option>K-419</option>
+                    <option>K-420</option>
+                    <option>K-421</option>
+                    <option>K-422</option>
+                    <option>K-423</option>
+                    <option>K-424</option>
+                    <option>K-425</option>
+                    <option>K-426</option>
+                    <option>K-427</option>
+                    <option>K-428</option>
+                    <option>K-429</option>
+                    <option>K-430</option>
+                    <option>K-431</option>
+                    <option>K-432</option>
+                    <option>K-433</option>
+                    <option>K-434</option>
+                    <option>K-435</option>
+                    <option>K-436</option>
+                    <option>K-437</option>
+                    <option>K-438</option>
+                    <option>K-439</option>
+                    <option>K-440</option>
+                    <option>K-441</option>
+                    <option>K-442</option>
+                    <option>K-443</option>
+                    <option>K-444</option>
+                    <option>K-445</option>
+                    <option>K-446</option>
+                    <option>K-447</option>
+                    <option>K-448</option>
+                    <option>K-449</option>
+                    <option>K-450</option>
+                    <option>K-451</option>
+                    <option>K-452</option>
+                    <option>K-453</option>
+                    <option>K-454</option>
+                    <option>K-455</option>
+                    <option>K-456</option>
+                    <option>K-457</option>
+                    <option>K-458</option>
+                    <option>K-459</option>
+                    <option>K-460</option>
+                    <option>K-461</option>
+                    <option>K-462</option>
+                    <option>K-463</option>
+                    <option>K-464</option>
+                    <option>K-465</option>
+                    <option>K-466</option>
+                    <option>K-467</option>
+                    <option>K-468</option>
+                    <option>K-469</option>
+                    <option>K-470</option>
+                    <option>K-471</option>
+                    <option>K-472</option>
+                    <option>K-473</option>
+                    <option>K-474</option>
+                    <option>K-475</option>
+                    <option>K-476</option>
+                    <option>K-477</option>
+                    <option>K-478</option>
+                    <option>K-479</option>
+                    <option>K-480</option>
+                    <option>K-481</option>
+                    <option>K-482</option>
+                    <option>K-483</option>
+                    <option>K-484</option>
+                    <option>K-485</option>
+                    <option>K-486</option>
+                    <option>K-487</option>
+                    <option>K-488</option>
+                    <option>K-489</option>
+                    <option>K-490</option>
+                    <option>K-491</option>
+                    <option>K-492</option>
+                    <option>K-493</option>
+                    <option>K-494</option>
+                    <option>K-495</option>
+                    <option>K-496</option>
+                    <option>K-497</option>
+                    <option>K-498</option>
+                    <option>K-499</option>
+                    <option>K-500</option>
+                    <option>K-501</option>
+                    <option>K-502</option>
+                    <option>K-503</option>
+                    <option>K-504</option>
+                    <option>K-505</option>
+                    <option>K-506</option>
+                    <option>K-507</option>
+                    <option>K-508</option>
+                    <option>K-509</option>
+                    <option>K-510</option>
+                    <option>K-511</option>
+                    <option>K-512</option>
+                    <option>K-513</option>
+                    <option>K-514</option>
+                    <option>K-515</option>
+                    <option>K-516</option>
+                    <option>K-517</option>
+                    <option>K-518</option>
+                    <option>K-519</option>
+                    <option>K-520</option>
+                    <option>K-521</option>
+                    <option>K-522</option>
+                    <option>K-523</option>
+                    <option>K-524</option>
+                    <option>K-525</option>
+                    <option>K-526</option>
+                    <option>K-527</option>
+                    <option>K-528</option>
+                    <option>K-529</option>
+                    <option>K-530</option>
+                    <option>K-531</option>
+                    <option>K-532</option>
+                    <option>K-533</option>
+                    <option>K-534</option>
+                    <option>K-535</option>
+                    <option>K-536</option>
+                    <option>K-537</option>
+                    <option>K-538</option>
+                    <option>K-539</option>
+                    <option>K-540</option>
+                    <option>K-541</option>
+                    <option>K-542</option>
+                    <option>K-543</option>
+                    <option>K-544</option>
+                    <option>K-545</option>
+                    <option>K-546</option>
+                    <option>K-547</option>
+                    <option>K-548</option>
+                    <option>K-549</option>
+                    <option>K-550</option>
+                    <option>K-551</option>
+                    <option>K-552</option>
+                    <option>K-553</option>
+                    <option>K-554</option>
+                    <option>K-555</option>
+                    <option>K-556</option>
+                    <option>K-557</option>
+                    <option>K-558</option>
+                    <option>K-559</option>
+                    <option>K-560</option>
+                    <option>K-561</option>
+                    <option>K-562</option>
+                    <option>K-563</option>
+                    <option>K-564</option>
+                    <option>K-565</option>
+                    <option>K-566</option>
+                    <option>K-567</option>
+                    <option>K-568</option>
+                    <option>K-569</option>
+                    <option>K-570</option>
+                    <option>K-571</option>
+                    <option>K-572</option>
+                    <option>K-573</option>
+                    <option>K-574</option>
+                    <option>K-575</option>
+                    <option>K-576</option>
+                    <option>K-577</option>
+                    <option>K-578</option>
+                    <option>K-579</option>
+                    <option>K-580</option>
+                    <option>K-581</option>
+                    <option>K-582</option>
+                    <option>K-583</option>
+                    <option>K-584</option>
+                    <option>K-585</option>
+                    <option>K-586</option>
+                    <option>K-587</option>
+                    <option>K-588</option>
+                    <option>K-589</option>
+                    <option>K-590</option>
+                    <option>K-591</option>
+                    <option>K-592</option>
+                    <option>K-593</option>
+                    <option>K-594</option>
+                    <option>K-595</option>
+                    <option>K-596</option>
+                    <option>K-597</option>
+                    <option>K-598</option>
+                    <option>K-599</option>
+                    <option>K-600</option>
+                    <option>K-601</option>
+                    <option>K-602</option>
+                    <option>K-603</option>
+                    <option>K-604</option>
+                    <option>K-605</option>
+                    <option>K-606</option>
+                    <option>K-607</option>
+                    <option>K-608</option>
+                    <option>K-609</option>
+                    <option>K-610</option>
+                </select>
+                <br>
+                <h5>If you wish to get more doors. Message us in the same way.</h5>
+            
+            `
+        });
+
+        productsSel.addEventListener("click", function () {
+            changes.innerHTML = `
+    <h4>Your selected option is Domestic Items</h4> <br>
+    <select name="select" class="form-select" id="inputState">
+            <option>--Choose the Domestic Item code--</option>
+            <option>Domestic Item 1</option>
+            <option>Domestic Item 2</option>
+            <option>Domestic Item 3</option>
+            <option>Domestic Item 4</option>
+            <option>Domestic Item 5</option>
+            <option>Domestic Item 6</option>
+            <option>Domestic Item 7</option>
+            <option>Domestic Item 8</option>
+            <option>Domestic Item 9</option>
+            <option>Domestic Item 10</option>
+            <option>Domestic Item 11</option>
+            <option>Domestic Item 12</option>
+            </select>
+
+
+    `
+        })
+
+        cabin.addEventListener("click", function () {
+            changes.innerHTML = `
+    <h4>Your selected option is Cabin</h4> <br>
+    <select name="select" class="form-select" id="inputState">
+            <option>--Choose the Cabin code--</option>
+                    <option>Cabin Item 76</option>
+                    <option>Cabin Item 77</option>
+                    <option>Cabin Item 78</option>
+                    <option>Cabin Item 79</option>
+                    <option>Cabin Item 80</option>
+                    <option>Cabin Item 81</option>
+                    <option>Cabin Item 82</option>
+            </select>
+
+
+    `
+        })
+
+
+        sheetsSel.addEventListener("click", function () {
+            changes.innerHTML = `
+
+            
+            <h4>Your selected option is FRP Sheets items</h4> <br>
+            <select name="select" class="form-select" id="inputState">
+                    <option>--Choose the FRP Sheet code--</option>
+                    <option>FRP Sheet 13</option>
+                    <option>FRP Sheet 14</option>
+                    <option>FRP Sheet 15</option>
+                    <option>FRP Sheet 16</option>
+                    <option>FRP Sheet 17</option>
+                    <option>FRP Sheet 18</option>
+                    <option>FRP Sheet 19</option>
+                    <option>FRP Sheet 20</option>
+                    <option>FRP Sheet 21</option>
+                    <option>FRP Sheet 22</option>
+                    <option>FRP Sheet 23</option>
+                    <option>FRP Sheet 24</option>
+                    <option>FRP Sheet 25</option>
+                    </select>
+
+
+
+            ` + ` <br><br>
+
+            
+<h4>Your selected option is Color Sheets</h4> <br>
+<select name="select" class="form-select" id="inputState">
+        <option>--Choose the Color Sheet code--</option>
+        <option>Sheet 1</option>
+        <option>Sheet 2</option>
+        <option>Sheet 3</option>
+        <option>Sheet 4</option>
+        <option>Sheet 5</option>
+        <option>Sheet 6</option>
+        <option>Sheet 7</option>
+        <option>Sheet 8</option>
+        <option>Sheet 9</option>
+        <option>Sheet 10</option>
+        <option>Sheet 11</option>
+        <option>Sheet 12</option>
+        <option>Sheet 13</option>
+        <option>Sheet 14</option>
+        <option>Sheet 15</option>
+        <option>Sheet 16</option>
+        <option>Sheet 17</option>
+        <option>Sheet 18</option>
+        <option>Sheet 19</option>
+        <option>Sheet 20</option>
+        <option>Sheet 21</option>
+        <option>Sheet 22</option>
+        <option>Sheet 23</option>
+        <option>Sheet 24</option>
+        <option>Sheet 25</option>
+        <option>Sheet 26</option>
+        <option>Sheet 27</option>
+        <option>Sheet 28</option>
+        <option>Sheet 29</option>
+        <option>Sheet 30</option>
+        <option>Sheet 31</option>
+        <option>Sheet 32</option>
+        <option>Sheet 33</option>
+        <option>Sheet 34</option>
+        <option>Sheet 35</option>
+        <option>Sheet 36</option>
+        <option>Sheet 37</option>
+        <option>Sheet 38</option>
+        <option>Sheet 39</option>
+        <option>Sheet 40</option>
+        <option>Sheet 41</option>
+        <option>Sheet 42</option>
+        <option>Sheet 43</option>
+        <option>Sheet 44</option>
+        <option>Sheet 45</option>
+        <option>Sheet 46</option>
+        <option>Sheet 47</option>
+        <option>Sheet 48</option>
+        <option>Sheet 49</option>
+        </select>
+
+
+
+`
+        })
+
+        automobiles.addEventListener("click", function () {
+            changes.innerHTML = `
+    
+                
+<h4>Your selected option is Automobiles</h4> <br>
+<select name="select" class="form-select" id="inputState">
+<option>--Choose the Automobiles code--</option>
+<option>Automobile 26</option>
+<option>Automobile 27</option>
+<option>Automobile 28</option>
+<option>Automobile 29</option>
+<option>Automobile 30</option>
+<option>Automobile 31</option>
+<option>Automobile 32</option>
+<option>Automobile 33</option>
+<option>Automobile 34</option>
+    
+    `
+        })
+
+        water.addEventListener("click", function () {
+            changes.innerHTML = `
+    
+                
+<h4>Your selected option is FRP Water tanks and chambers</h4> <br>
+<select name="select" class="form-select" id="inputState">
+        <option>--Choose the FRP Water tanks and chamber code--</option>
+        <option>FRP Water tanks and Chambers 35</option>
+        <option>FRP Water tanks and Chambers 36</option>
+        <option>FRP Water tanks and Chambers 37</option>
+        <option>FRP Water tanks and Chambers 38</option>
+        <option>FRP Water tanks and Chambers 39</option>
+        <option>FRP Water tanks and Chambers 40</option>
+        <option>FRP Water tanks and Chambers 41</option>
+    </select>
+    `
+        });
+
+
+
+        ventil.addEventListener("click", function () {
+            changes.innerHTML = ` 
+    
+                
+    <h4>Your selected option is Industrial Parts</h4> <br>
+    <select name="select" class="form-select" id="inputState">
+        <option>Automobile and Industrial 27</option>
+<option>Automobile and Industrial 28</option>
+<option>Automobile and Industrial 29</option>
+<option>Automobile and Industrial 30</option>
+<option>Automobile and Industrial 31</option>
+<option>Automobile and Industrial 32</option>
+<option>Automobile and Industrial 33</option>
+<option>Automobile and Industrial 34</option>
+        </select>
+        `;
+        })
+
+
+
+        ventils.addEventListener("click", function () {
+            changes.innerHTML = `
+
+    <div class="mb-1" id="sometet" style = " width: 90%;">
+        <label for="exampleFormControlTextarea1" class="form-label"><b>Type a message to the owner about Ventilators.</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            </div>
+
+
+
+
+`;
+        })
+
+
+
+        play.addEventListener("click", function () {
+            changes.innerHTML = `
+<div class="mb-1" style = " width: 40vw">
+<h4>Your selected option is Playground Equipments</h4> <br>
+    
+
+    <select name="select" class="form-select" id="inputState">
+                    <option>--Choose a code from Playground Equipments--</option>
+                    <option>Playground Equipments - Rock climbing</option>
+                    <option>Playground Equipments - Climbing steps</option>
+                    <option>Playground Equipments - Rope climbing for kids</option>
+                    <option>Playground Equipments - Slider</option>
+    </select>
+</div>
+            `
+        })
+
+        others.addEventListener("click", function () {
+            changes.innerHTML = `
+<div class="mb-1" style = " width: 40vw">
+<h4>Your selected option is Sheds/Canopy/Dome/Pillars</h4> <br>
+    
+
+    <select name="select" class="form-select" id="inputState">
+                    <option>--Choose a code from Sheds/Canopy/Dome/Pillars--</option>
+                    <option>Sheds/Canopy/Dome/Pillars 42</option>
+                    <option>Sheds/Canopy/Dome/Pillars 43</option>
+                    <option>Sheds/Canopy/Dome/Pillars 44</option>
+                    <option>Sheds/Canopy/Dome/Pillars 45</option>
+                    <option>Sheds/Canopy/Dome/Pillars 46</option>
+                    <option>Sheds/Canopy/Dome/Pillars 47</option>
+                    <option>Sheds/Canopy/Dome/Pillars 48</option>
+                    <option>Sheds/Canopy/Dome/Pillars 49</option>
+                    <option>Sheds/Canopy/Dome/Pillars 50</option>
+                    <option>Sheds/Canopy/Dome/Pillars 51</option>
+                    <option>Sheds/Canopy/Dome/Pillars 52</option>
+                    <option>Sheds/Canopy/Dome/Pillars 53</option>
+                    <option>Sheds/Canopy/Dome/Pillars 54</option>
+                    <option>Sheds/Canopy/Dome/Pillars 55</option>
+                    </select>
+                    
+</div>`;
+        })
+    </script>
+</body>
+
+</html>

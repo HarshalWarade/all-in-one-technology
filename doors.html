@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose a door</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="prody.css"> -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap');
+
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        *::selection {
+            background-color: #f3effe;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            width: 1100px;
+            height: 800px;
+            box-sizing: border-box;
+            padding: 20px;
+        }
+
+        .box img {
+            width: 100%;
+            height: 100%;
+        }
+
+        #choose {
+            margin: 30px;
+            padding: 5px 15px;
+            text-decoration: none;
+            color: #fff;
+            background-color: #000;
+        }
+
+        .title {
+            font-weight: 800;
+            color: red;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 700px) {
+            .box {
+                width: 100%;
+                height: 50%;
+            }
+
+            #imaContainer {
+                width: 10vw;
+                height: 40vh;
+            }
+
+            #imaContainer img {
+                width: 90vw;
+                height: 55%;
+            }
+        }
+
+        #top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px 0;
+        }
+
+        .top {
+            text-decoration: none;
+            padding: 5px 15px;
+            background-color: rgb(225, 53, 255);
+            color: #fff;
+            transition: 0.5s ease;
+            font-weight: 700;
+        }
+
+        .top:hover {
+            background-color: #fff;
+            color: rgb(225, 53, 255);
+            border: 2px solid rgb(225, 53, 255);
+        }
+
+
+        #sido {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        #sido .card {
+            margin: 30px;
+            /* box-shadow: 0 0 10px black; */
+        }
+
+        .card-title {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .view {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* width: ; */
+            /* border: 2px solid red; */
+        }
+
+        .view a {
+            width: 100%;
+        }
+
+        #imaContainer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 95vh;
+            width: 95vw;
+        }
+        #imaContainer img
+        {
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container my-4" style="display: flex; justify-content: center; align-items: center;">
+
+        <a href="index.html" style="text-decoration: none; color: #fff; background-color: #000; border-radius: 0px; padding: 8px 18px;">Go back</a>
+    </div>
+    <h4 class="title" style="text-align: center; padding: 20px;">
+        Select the door you want to buy and later choose the same <strong
+            style="color: rgb(49, 218, 49);">Door-Code</strong> in the <a href="contact.html">Contact Us</a> page.
+    </h4>
+    <br>
+
+    <style>
+        @media(max-width: 700px){
+            #imaContainer
+            {
+                height: 44vh;
+            }
+            #proImageDoors
+            {
+                width: 100%;
+                height: 100%;
+            }
+        }
+    </style>
+    <div class="container" id="imaContainer">
+        <h4>FRP Doors</h4> <br> <br>
+        <img src="img/doors/all.png" id="proImageDoors" alt="">
+    </div>
+    <br><br>
+    <br><br>
+
+    <h3>Lamination Doors</h3>
+    <div class="main">
+        <div class="box">
+            <img src="kd/1.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/2.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/3.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/4.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/5.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/6.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/7.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/8.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/9.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/10.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/11.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/12.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/13.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/14.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/15.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/16.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/17.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/18.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/19.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/20.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/21.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/22.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/23.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/24.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/25.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/26.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/27.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/28.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/29.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/30.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/31.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/32.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/33.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/34.png" alt="">
+        </div>
+        <div class="box">
+            <img src="kd/35.png" alt="">
+        </div>
+
+        <div id="top">
+            <a href="#" class="top">Go to top</a>
+        </div>
+    </div>
+</body>
+
+</html>
